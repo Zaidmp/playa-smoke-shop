@@ -20,7 +20,7 @@ const SHOP = {
   hours: "",              // e.g. "Mon–Sun · 9 AM – 11 PM" — leave "" to hide
   phone: "",              // e.g. "(310) 000-0000" — leave "" to hide
   instagram: "",          // e.g. "playasmokeshop" — leave "" to hide
-  ageGate: true           // true shows the 21+ check on entry; false turns it off
+  ageGate: false          // true shows the 21+ check on entry; false turns it off
 };
 
 /* Flavors below are a starting list from each brand's lineup.
